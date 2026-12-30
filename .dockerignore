@@ -1,0 +1,13 @@
+.git
+.gitignore
+.dockerignore
+*.md
+LICENSE
+
+# Never send runtime secrets / state to the Docker daemon
+ssl/
+acme/
+acme-state/
+logs/
+html/
+conf.d/

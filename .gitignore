@@ -1,0 +1,12 @@
+# Runtime directories created by docker-compose bind mounts (do NOT commit certs/keys/state)
+/ssl/
+/acme/
+/acme-state/
+/logs/
+/html/
+conf.d/
+
+# Logs & OS noise
+*.log
+.DS_Store
+Thumbs.db
